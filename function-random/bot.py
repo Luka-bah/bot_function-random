@@ -51,4 +51,4 @@ async def mymeme(ctx):
         picture = discord.File(f)
     await ctx.send(file=picture)
 
-bot.run("MTU3MjQwMjA0MDM1MTQ5MDEwOA.G3lAkq.ecSudH1_-DvSETQAxn5PGb8r9fglMLWgRLupak")
+bot.run("Your Token, edit here")
